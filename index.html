@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Terminal Web - Jarvis</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #4af626;
+            font-family: 'Roboto Mono', monospace;
+            display: flex;
+            justify-content: center; /* Centra horizontalmente */
+            align-items: center;     /* Centra verticalmente */
+            min-height: 100vh;       /* Asegura que el body ocupe toda la altura del viewport */
+            margin: 0;               /* Elimina el margen predeterminado del body */
+        }
+        .terminal {
+            background-color: #000000;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #333;
+            max-width: 600px;
+        }
+        .prompt { color: #888; }
+        input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #4af626;
+            color: #4af626;
+            font-family: 'Roboto Mono', monospace;
+            outline: none;
+            width: 50px;
+            text-align: center;
+        }
+        button {
+            background: #222;
+            color: #fff;
+            border: 1px solid #444;
+            padding: 4px 12px;
+            cursor: pointer;
+            font-family: 'Roboto Mono', monospace;
+        }
+        button:hover { background: #333; }
+        #salida-terminal { margin-top: 1.5rem; color: #fff; }
+    </style>
+</head>
+<body>
+    <div class="terminal">
+        <div><span class="prompt">jarvis@linuxmint:~$</span> Inicializando módulo de cálculo...</div>
+        <br>
+        <div>
+            <span class="prompt">jarvis@linuxmint:~$</span> sumar
+            <input type="number" id="num1" placeholder="a">
+            <input type="number" id="num2" placeholder="b">
+            <button id="btn-ejecutar">Ejecutar</button>
+        </div>
+        <div id="salida-terminal"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
